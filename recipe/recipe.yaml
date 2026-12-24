@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.5.1"
 
 package:
   name: strsimpy
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/strsimpy/strsimpy-${{ version }}.tar.gz
-  sha256: b19f3701a8501bd02874dc6f76d66654cb3ecf4c2a800963c50e29cd8c16cd74
+  sha256: a5a4cc5aed403a0b372a21c51d1e046549e7c4ce59d8c6392025d195faacbe06
 
 build:
   number: 0
